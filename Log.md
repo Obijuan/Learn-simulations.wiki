@@ -61,6 +61,7 @@ fury.window.show(scene)
 
 Si lo tenemos todo instalado correcta se ejecuta muy fácilmente pinchando en el botón de play de la parte superior derecha. En la parte inferior derecha observamos que estamos trabajando en el entorno virtual de python
 
+![](https://github.com/Obijuan/Learn-simulations/blob/main/Log/Images/2024-04-04-n02-vscode-Ej01.png)  
 
 
 🚧 DEBUG 🚧  
