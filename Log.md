@@ -63,6 +63,17 @@ Si lo tenemos todo instalado correcta se ejecuta muy fácilmente pinchando en el
 
 ![](https://github.com/Obijuan/Learn-simulations/blob/main/Log/Images/2024-04-04-n02-vscode-Ej01.png)  
 
+Al ejecutar el programa se nos abre una ventana pequeña, de 300x300 con el cubo rojo:
+
+![](https://github.com/Obijuan/Learn-simulations/blob/main/Log/Images/2024-04-04-n03-vscode-Ej01-cubo.png)  
+
+Por la posición inicial de la cámara, este cubo se muestra en 2D. Pero utilizando el ratón y los controles de Blender podemos rotar la vista, desplazarla y hacer zoom
+
+* Rueda del ratón: zoom dentro/fuera
+* Botón izquierdo + arrastrar: rotar la cámara
+* Botón central + arrastrar: Mover la cámara
+
+![](https://github.com/Obijuan/Learn-simulations/blob/main/Log/Images/2024-04-04-n04-vscode-Ej01-cubo-rot.png)   
 
 🚧 DEBUG 🚧  
 
