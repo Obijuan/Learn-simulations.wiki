@@ -22,6 +22,15 @@ La página con los tutoriales está caida hoy (qué mala suerte...). Pero todos 
 
 Los tutoriales se generan dinámicamente a partir de la info del repo. En este archivo se pueden ver las secciones del tutorial y los nombres de los diferentes ejemplos: https://github.com/fury-gl/fury/blob/master/docs/examples/_valid_examples.toml
 
+Lo primero es preparar el entorno. En el repositorio de este Log se ha creado un entorno virtual de python y se han instalado los paquetes:
+
+```bash
+pip install numpy
+pip install fury
+```
+
+
+
 🚧 DEBUG 🚧  
 viz_earth_coordinates.py
 
