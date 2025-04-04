@@ -18,6 +18,8 @@ si bien pybullet tiene integrado ya una GUI donde se renderizan las simulaciones
 
 ## Tutorial de Fury
 
+La página con los tutoriales está caida hoy (qué mala suerte...). Pero todos los ejemplos están su repositorio de github. Así que los voy a ir poniendo en marcha desde ahí
+
 
 
 
