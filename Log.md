@@ -29,6 +29,11 @@ pip install numpy
 pip install fury
 ```
 
+Estoy usando VSCODE 1.99.0:
+
+![](https://github.com/Obijuan/Learn-simulations/blob/main/Log/Images/2024-04-04-n01-vscode-version.png)  
+
+
 ### Ejemplo 01: Cubo rojo unitario
 
 El ejemplo "hola mundo" mínimo, que renderiza un cubo rojo unitario (1x1x1) en la pantalla es el siguiente:
@@ -55,6 +60,7 @@ fury.window.show(scene)
 ```
 
 Si lo tenemos todo instalado correcta se ejecuta muy fácilmente pinchando en el botón de play de la parte superior derecha. En la parte inferior derecha observamos que estamos trabajando en el entorno virtual de python
+
 
 
 🚧 DEBUG 🚧  
