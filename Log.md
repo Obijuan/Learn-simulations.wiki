@@ -20,6 +20,9 @@ si bien pybullet tiene integrado ya una GUI donde se renderizan las simulaciones
 
 La página con los tutoriales está caida hoy (qué mala suerte...). Pero todos los ejemplos están su repositorio de github. Así que los voy a ir poniendo en marcha desde ahí
 
+Los tutoriales se generan dinámicamente a partir de la info del repo. En este archivo se pueden ver las secciones del tutorial y los nombres de los diferentes ejemplos: https://github.com/fury-gl/fury/blob/master/docs/examples/_valid_examples.toml
 
+🚧 DEBUG 🚧
+viz_earth_coordinates.py
 
 
