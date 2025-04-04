@@ -9,4 +9,15 @@ En su momento reharé este tutorial, pero en lenguaje python y utilizando herram
 
 # 2025-04-04
 
+Como simulador físico voy a probar el [pybullet](https://pybullet.org/wordpress/index.php/forum-2/)  
+Este es el simulador empleado en la asignatura de modelado y simulación, impartida por mi compañero Roberto Calvo. En este repositorio tiene unos ejemplos muy buenos para comenzar:
+
+* [Ejemplos para Pybullet](https://gitlab.eif.urjc.es/roberto.calvo/msr/-/tree/main/pybullet?ref_type=heads)  
+
+si bien pybullet tiene integrado ya una GUI donde se renderizan las simulaciones en 3D, voy a realizar el renderizado, inicialmente, utilizando [Fury](https://github.com/fury-gl/fury?tab=readme-ov-file): Free Unified Rendering in Python. Es un módulo python para renderizar imágnes científicas
+
+## Tutorial de Fury
+
+
+
 
