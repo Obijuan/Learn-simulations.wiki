@@ -75,6 +75,61 @@ Por la posición inicial de la cámara, este cubo se muestra en 2D. Pero utiliza
 
 ![](https://github.com/Obijuan/Learn-simulations/blob/main/Log/Images/2024-04-04-n04-vscode-Ej01-cubo-rot.png)   
 
+### Ejemplo 02: Dos cubos
+
+En este ejemplo añadimos 2 cubos a la escena. Uno es un **cubo blanco** situado en el origen. El otro es un **cubo rojo** del mismo tamaño situado a 2 unidades hacia el eje x. Es decir, que está en la posición (2, 0, 0).  Lo que quiero determinar es hacia donde está cada eje en fury
+
+Además usamos una pantalla más grande, de 600x600
+
+Este es el código:
+
+```python
+"""
+  Dibujar dos cubos iguales, uno es blanco y el otro rojo, separados una
+  distancia de 2 unidades en el eje X.
+"""
+
+import numpy as np
+import fury
+
+# ------------------ Constantes
+ORIGEN = np.zeros([1, 3])
+
+# -- Colores
+BLANCO = np.array([1, 1, 1])
+RED = np.array([1, 0, 0])
+BLUE = np.array([0, 0, 1])
+
+# -- Tamaño de la ventana
+PANTALLA = (600, 600)
+
+# ------------------- Construir los objetos a visualizar
+# --- Primer cubo
+cubo1 = fury.actor.cube(ORIGEN, colors=BLANCO)
+
+# -- Crear el segundo cubo
+cubo2 = fury.actor.cube(ORIGEN, colors=RED)
+cubo2.SetPosition(2, 0, 0)  # -- Cambiamos la posicion del cubo2
+
+
+# -----------------  Crear la escena con los elementos
+scene = fury.window.Scene()
+scene.add(cubo1)
+scene.add(cubo2)
+
+# -- Mostrar la ventana principal
+# -- Por defecto tiene un tamaño de 300x300
+fury.window.show(scene, size=PANTALLA)
+```
+
+Este es el resultado nada más ejecutarse el programa. Vemos que el cubo rojo está situado a la derecha del origen. Ya sabemos hacia dónde apunta el eje x
+
+![](https://github.com/Obijuan/Learn-simulations/blob/main/Log/Images/2024-04-04-n05-Ej02-cubox2.png)  
+
+Y aquí lo vemos cambiando el ángulo de la cámara:
+
+![](https://github.com/Obijuan/Learn-simulations/blob/main/Log/Images/2024-04-04-n06-Ej02-cubox2-3D.png)  
+
 🚧 DEBUG 🚧  
 
 
