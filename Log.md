@@ -132,5 +132,5 @@ Y aquí lo vemos cambiando el ángulo de la cámara:
 
 🚧 DEBUG 🚧  
 
-
+* Ejemplo 3: poner 4 cubos: uno en origen y los otros en los diferentes ejes (usar mismos colores de Freecad. Ejex: Rojo. Ejey: Verde. Eje Z: Azul)  
 
