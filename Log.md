@@ -29,6 +29,34 @@ pip install numpy
 pip install fury
 ```
 
+### Ejemplo 01: Cubo rojo unitario
+
+El ejemplo "hola mundo" mínimo, que renderiza un cubo rojo unitario (1x1x1) en la pantalla es el siguiente:
+
+```python
+import numpy as np
+import fury
+
+# --------- Constantes
+ORIGEN = np.zeros([1, 3])
+
+# -- Crear un cubo en el origen. Por defecto es un cubo de 1x1x1
+# -- y el color es rojo
+cubo = fury.actor.cube(ORIGEN)
+
+# -- Creamos una escena nueva vacia
+# -- y añadimos el cubo
+scene = fury.window.Scene()
+scene.add(cubo)
+
+# -- Mostrar la ventana principal
+# -- Por defecto tiene un tamaño de 300x300
+fury.window.show(scene)
+```
+
+Si lo tenemos todo instalado correcta se ejecuta muy fácilmente pinchando en el botón de play de la parte superior derecha. En la parte inferior derecha observamos que estamos trabajando en el entorno virtual de python
+
+
 
 
 🚧 DEBUG 🚧  
