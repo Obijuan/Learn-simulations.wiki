@@ -195,7 +195,11 @@ Y esta es la misma pero rotada para verla en 3D:
 
 ![](https://github.com/Obijuan/Learn-simulations/blob/main/Log/Images/2024-04-05-n02-Ej03-cubox4-3D.png)  
 
+
 🚧 DEBUG 🚧  
 
+* Api Reference:
+  * https://fury.gl/dev/reference/index.html
+* En la Api reference se pueden ver todos los objetos disponibles... ¡Son muchos!  
 
 
