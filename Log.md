@@ -130,7 +130,72 @@ Y aquí lo vemos cambiando el ángulo de la cámara:
 
 ![](https://github.com/Obijuan/Learn-simulations/blob/main/Log/Images/2024-04-04-n06-Ej02-cubox2-3D.png)  
 
+# 2025-04-04
+
+### Ejemplo 04: Cuatro cubos
+
+En este ejemplo quiero caracterizar todos los ejes coordenadas. Colocamos 4 cubos iguales en tamaño, uno en el origen y 3 en el resto de ejes, a 2 unidades de distancia del origen, con los colores Rojo (X), Verde(Y) y Azul(Z) (Mismos colores que se usan en Freecad)  
+
+Este es el código
+
+```python
+"""
+  Dibujar cuatro cubos iguales:
+  * Cubo 1: (BLANCO) en el origen
+  * Cubo 2: (ROJO) en el eje X (2,0,0)
+  * Cubo 3: (VERDE) en el eje Y (0,2,0)
+  * Cubo 4: (AZUL) en el eje Z (0,0,2)
+"""
+
+import numpy as np
+from fury import actor, window
+
+# ------------------ Constantes
+ORIGEN = np.zeros([1, 3])
+
+# -- Colores
+WHITE = np.array([1, 1, 1])
+RED = np.array([1, 0, 0])
+GREEN = np.array([0, 1, 0])
+BLUE = np.array([0, 0, 1])
+
+# -- Tamaño de la ventana
+PANTALLA = (600, 600)
+
+# ------------------- Construir los objetos a visualizar
+# --- Crear los cubos
+cubo1 = actor.cube(ORIGEN, colors=WHITE)
+cubo2 = actor.cube(ORIGEN, colors=RED)
+cubo3 = actor.cube(ORIGEN, colors=GREEN)
+cubo4 = actor.cube(ORIGEN, colors=BLUE)
+
+# --- Posicionar los cubos
+cubo2.SetPosition(2, 0, 0)  # Cubo en el eje X
+cubo3.SetPosition(0, 2, 0)  # Cubo en el eje Y
+cubo4.SetPosition(0, 0, 2)  # Cubo en el eje Z
+
+# -----------------  Crear la escena con los elementos
+scene = window.Scene()
+scene.add(cubo1)
+scene.add(cubo2)
+scene.add(cubo3)
+scene.add(cubo4)
+
+# ----------------- Crear la ventana
+# -- Mostrar la ventana principal
+# -- Por defecto tiene un tamaño de 300x300
+window.show(scene, size=PANTALLA)
+```
+
+Esta es la imagen que se obtiene al ejecutarlo:
+
+![](https://github.com/Obijuan/Learn-simulations/blob/main/Log/Images/2024-04-05-n01-Ej03-cubox4.png)  
+
+Y esta es la misma pero rotada para verla en 3D:
+
+![](https://github.com/Obijuan/Learn-simulations/blob/main/Log/Images/2024-04-05-n02-Ej03-cubox4-3D.png)  
+
 🚧 DEBUG 🚧  
 
-* Ejemplo 3: poner 4 cubos: uno en origen y los otros en los diferentes ejes (usar mismos colores de Freecad. Ejex: Rojo. Ejey: Verde. Eje Z: Azul)  
+
 
