@@ -254,6 +254,8 @@ El resultado es exactamente el mismo que el ejemplo 3
 
 * Ejemplo 5: Dibujar una flecha roja en el eje x
 * Ejemplo 6: Dibujar ejes coordenadados con flechas: eje x, eje y, eje z
+* Ejemplo 7: Dibujar eje coordenado usando objeto primitivo
+* Ejemplo 8: Animación simple: mover un cubo
 * Api Reference:
   * https://fury.gl/dev/reference/index.html
 * En la Api reference se pueden ver todos los objetos disponibles... ¡Son muchos!  
