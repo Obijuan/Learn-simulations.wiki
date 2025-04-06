@@ -130,9 +130,9 @@ Y aquí lo vemos cambiando el ángulo de la cámara:
 
 ![](https://github.com/Obijuan/Learn-simulations/blob/main/Log/Images/2024-04-04-n06-Ej02-cubox2-3D.png)  
 
-# 2025-04-04
+# 2025-04-05
 
-### Ejemplo 04: Cuatro cubos
+### Ejemplo 03: Cuatro cubos
 
 En este ejemplo quiero caracterizar todos los ejes coordenadas. Colocamos 4 cubos iguales en tamaño, uno en el origen y 3 en el resto de ejes, a 2 unidades de distancia del origen, con los colores Rojo (X), Verde(Y) y Azul(Z) (Mismos colores que se usan en Freecad)  
 
@@ -194,6 +194,60 @@ Esta es la imagen que se obtiene al ejecutarlo:
 Y esta es la misma pero rotada para verla en 3D:
 
 ![](https://github.com/Obijuan/Learn-simulations/blob/main/Log/Images/2024-04-05-n02-Ej03-cubox4-3D.png)  
+
+# 2025-04-06
+
+### Ejemplo 04: Cuatro cubos (Versión 2)
+
+Este es el mismo ejemplo que el 3: se dibujan los 4 mismos cubos, pero como **un único actor**. Se declara un array con los centros de los cuatro cubos, y otro con los colores
+
+```python
+"""
+  Dibujar cuatro cubos iguales:
+  * Cubo 1: (BLANCO) en el origen
+  * Cubo 2: (ROJO) en el eje X (2,0,0)
+  * Cubo 3: (VERDE) en el eje Y (0,2,0)
+  * Cubo 4: (AZUL) en el eje Z (0,0,2)
+"""
+
+import numpy as np
+from fury import actor, window
+
+# ------------------ Constantes
+ORIGEN = np.array([0, 0, 0])
+POS_EJEX = np.array([2, 0, 0])
+POS_EJEY = np.array([0, 2, 0])
+POS_EJEZ = np.array([0, 0, 2])
+
+# -- Colores
+WHITE = np.array([1, 1, 1])
+RED = np.array([1, 0, 0])
+GREEN = np.array([0, 1, 0])
+BLUE = np.array([0, 0, 1])
+
+# -- Tamaño de la ventana
+PANTALLA = (600, 600)
+
+# ---- Construir los objetos a visualizar
+# -- Array2 con las posiciones de los cubos y sus colores
+#                   Cubo 1   Cubo 2     Cubo 3   Cubo 4
+centers = np.array([ORIGEN, POS_EJEX, POS_EJEY, POS_EJEZ])
+colors = np.array([WHITE,   RED,      GREEN,    BLUE])
+
+# --- Crear los cubos
+cubos = actor.cube(centers, colors=colors)
+
+# --- Crear la escena con los elementos
+scene = window.Scene()
+scene.add(cubos)
+
+# ---- Crear la ventana
+window.show(scene, size=PANTALLA)
+```
+
+El resultado es exactamente el mismo que el ejemplo 3
+
+
 
 
 🚧 DEBUG 🚧  
