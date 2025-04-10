@@ -247,12 +247,13 @@ window.show(scene, size=PANTALLA)
 
 El resultado es exactamente el mismo que el ejemplo 3
 
+# 2025-04-10
 
+### Ejemplo 05: Flecha en el eje X
 
 
 🚧 DEBUG 🚧  
 
-* Ejemplo 5: Dibujar una flecha roja en el eje x
 * Ejemplo 6: Dibujar ejes coordenadados con flechas: eje x, eje y, eje z
 * Ejemplo 7: Dibujar eje coordenado usando objeto primitivo
 * Ejemplo 8: Animación simple: mover un cubo
