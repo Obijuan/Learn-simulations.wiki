@@ -414,6 +414,7 @@ Este es el resultado:
 
 🚧 DEBUG 🚧  
 
+* Ejemplo 9: Posicionamiento de la camara
 * Ejemplo x: Animación simple: mover un cubo
 * Api Reference:
   * https://fury.gl/dev/reference/index.html
