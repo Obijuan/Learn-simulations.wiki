@@ -412,9 +412,57 @@ Este es el resultado:
 ![](https://github.com/Obijuan/Learn-simulations/blob/main/Log/Images/2024-04-10-n07-Ej08-Esferas-2.png)  
 ![](https://github.com/Obijuan/Learn-simulations/blob/main/Log/Images/2024-04-10-n06-Ej08-Esferas.png)  
 
+### Ejemplo 09: Posicionamiento de la cámara
+
+En este ejemplo se posiciona la cámara automáticamente para ver el cubo con perspectiva. El cubo es de color blanco transparente. Se colocan también unos ejes coordenados para ver mejor la horientación del cubo
+
+```python
+"""
+  Poner un Cubo en el origen de color blanco con transparencia
+  También un sistema de coordenadas
+  Posicionar la cámara
+"""
+
+import numpy as np
+from fury import actor, window
+
+# ------- Constantes
+ORIGEN = np.array([0, 0, 0])
+
+# -- Color blanco con transparencia
+WHITE_TRANS = np.array([1, 1, 1, 0.8])
+
+# -- Tamaño de la ventana
+PANTALLA = (600, 400)
+
+# ------- Construir los objetos a visualizar
+centers = np.array([ORIGEN])
+colors = np.array([WHITE_TRANS])
+
+# --- Crear los cubos
+cubos = actor.cube(centers, colors=colors)
+
+# --- Crear el sistema coordenado
+ejes = actor.axes()
+
+# --- Crear la escena con los elementos
+scene = window.Scene()
+scene.add(ejes)
+scene.add(cubos)
+
+# --- Cambiar la posición de la cámara
+scene.GetActiveCamera().SetPosition(-50, 30, 80)
+
+# ---- Crear la ventana
+window.show(scene, size=PANTALLA)
+```
+
+Resultado:
+
+![](https://github.com/Obijuan/Learn-simulations/blob/main/Log/Images/2024-04-10-n08-Ej09-camera.png)  
+
 🚧 DEBUG 🚧  
 
-* Ejemplo 9: Posicionamiento de la camara
 * Ejemplo x: Animación simple: mover un cubo
 * Api Reference:
   * https://fury.gl/dev/reference/index.html
