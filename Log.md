@@ -575,7 +575,7 @@ Este es el resultado:
 
 🚧 DEBUG 🚧  
 
-* Ejemplo x: Animación simple: mover un cubo
+* Ejemplo 12: Animación simple: mover un cubo
 * Api Reference:
   * https://fury.gl/dev/reference/index.html
 * En la Api reference se pueden ver todos los objetos disponibles... ¡Son muchos!  
