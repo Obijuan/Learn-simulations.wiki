@@ -251,6 +251,46 @@ El resultado es exactamente el mismo que el ejemplo 3
 
 ### Ejemplo 05: Flecha en el eje X
 
+Vamos a dibujar una flecha roja en el sentido del eje X. Dibujar flechas es importante porque nos permite visualizar vectores
+
+```python
+"""
+  Dibujar una flecha roja apuntando hacia el eje X (sentido positivo)
+"""
+
+import numpy as np
+from fury import actor, window
+
+# ------------------ Constantes
+ORIGEN = np.array([0, 0, 0])
+EJE_X = np.array([1, 0, 0])
+
+# -- Colores
+RED = np.array([1, 0, 0])
+
+# -- Tamaño de la ventana
+PANTALLA = (600, 400)
+
+# ---- Construir los objetos a visualizar
+centers = np.array([ORIGEN])
+colors = np.array([RED])
+directions = np.array([EJE_X])
+
+# --- Crear la flecha
+flecha = actor.arrow(centers, directions, colors)
+
+# --- Crear la escena con los elementos
+scene = window.Scene()
+scene.add(flecha)
+
+# ---- Crear la ventana
+window.show(scene, size=PANTALLA)
+```
+
+Este es el resultado:
+
+![](https://github.com/Obijuan/Learn-simulations/blob/main/Log/Images/2024-04-10-n01-Ej05-flecha-x-1.png)   
+![](https://github.com/Obijuan/Learn-simulations/blob/main/Log/Images/2024-04-10-n02-Ej05-flecha-x-2.png)  
 
 🚧 DEBUG 🚧  
 
