@@ -292,9 +292,10 @@ Este es el resultado:
 ![](https://github.com/Obijuan/Learn-simulations/blob/main/Log/Images/2024-04-10-n01-Ej05-flecha-x-1.png)   
 ![](https://github.com/Obijuan/Learn-simulations/blob/main/Log/Images/2024-04-10-n02-Ej05-flecha-x-2.png)  
 
+### Ejemplo 06: dibujar 3 flechas en las direcciones de los 3 ejes
+
 🚧 DEBUG 🚧  
 
-* Ejemplo 6: Dibujar ejes coordenadados con flechas: eje x, eje y, eje z
 * Ejemplo 7: Dibujar eje coordenado usando objeto primitivo
 * Ejemplo 8: Animación simple: mover un cubo
 * Api Reference:
