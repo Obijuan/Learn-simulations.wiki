@@ -368,6 +368,50 @@ El resultado es el mismo que antes:
 
 ![](https://github.com/Obijuan/Learn-simulations/blob/main/Log/Images/2024-04-10-n05-Ej07-Sistema.png)  
 
+### Ejemplo 08: Dos esferas
+
+Las esferas son muy importantes porque nos permiten representar **puntos** en el espacio. En este ejemplo dibujamos 2 esferas del mismo tamaño. Una en el origen de coordenadas y otra en la posición (1,1,1). Además colocamos un sistema de ejes como referencia
+
+```python
+"""
+  Dibujar dos esferas, una blanca en el origen y otra amarilla
+  en la posición (1, 1, 1)
+"""
+
+import numpy as np
+from fury import actor, window
+
+# -- Constantes
+ORIGEN = np.array([0, 0, 0])
+PUNTO = np.array([1, 1, 1])
+WHITE = np.array([1, 1, 1])
+YELLOW = np.array([1, 1, 0])
+
+# -- Tamaño de la ventana
+PANTALLA = (600, 400)
+
+# -- Crear las esferas
+centers = np.array([ORIGEN, PUNTO])
+colors = np.array([WHITE, YELLOW])
+esfera1 = actor.sphere(centers, colors, radii=0.1)
+
+# --- Crear el sistema coordenado
+ejes = actor.axes()
+
+# --- Crear la escena con los elementos
+scene = window.Scene()
+scene.add(ejes)
+scene.add(esfera1)
+
+# ---- Crear la ventana
+window.show(scene, size=PANTALLA)
+```
+
+Este es el resultado:
+
+![](https://github.com/Obijuan/Learn-simulations/blob/main/Log/Images/2024-04-10-n07-Ej08-Esferas-2.png)  
+![](https://github.com/Obijuan/Learn-simulations/blob/main/Log/Images/2024-04-10-n06-Ej08-Esferas.png)  
+
 🚧 DEBUG 🚧  
 
 * Ejemplo x: Animación simple: mover un cubo
