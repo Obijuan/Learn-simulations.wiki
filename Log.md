@@ -339,10 +339,38 @@ Este es el resultado:
 ![](https://github.com/Obijuan/Learn-simulations/blob/main/Log/Images/2024-04-10-n03-Ej06-flechas-1.png)  
 ![](https://github.com/Obijuan/Learn-simulations/blob/main/Log/Images/2024-04-10-n04-Ej06-flechas-2.png)  
 
+### Ejemplo 07: Sistema coordenado en el origen
+
+En el ejemplo anterior ya hemos creado un sistema coordenado en el origen, a partir de 3 flechas. Pero lo podemos hacer de manera más fácil utilizando el método **axes()**. No hace falta pasar ningún parámetro. Mete el eje coordenado en el origen por defecto, y con los colores estándard
+
+```python
+"""
+  Dibujar un sistema de coordenadas en el origen
+"""
+
+from fury import actor, window
+
+# -- Tamaño de la ventana
+PANTALLA = (600, 400)
+
+# --- Crear el sistema coordenado
+ejes = actor.axes()
+
+# --- Crear la escena con los elementos
+scene = window.Scene()
+scene.add(ejes)
+
+# ---- Crear la ventana
+window.show(scene, size=PANTALLA)
+```
+
+El resultado es el mismo que antes:
+
+![](https://github.com/Obijuan/Learn-simulations/blob/main/Log/Images/2024-04-10-n05-Ej07-Sistema.png)  
+
 🚧 DEBUG 🚧  
 
-* Ejemplo 7: Dibujar eje coordenado usando objeto primitivo
-* Ejemplo 8: Animación simple: mover un cubo
+* Ejemplo x: Animación simple: mover un cubo
 * Api Reference:
   * https://fury.gl/dev/reference/index.html
 * En la Api reference se pueden ver todos los objetos disponibles... ¡Son muchos!  
