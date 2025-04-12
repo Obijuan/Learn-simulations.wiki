@@ -640,6 +640,8 @@ Resultado:
 
 ![](https://github.com/Obijuan/Learn-simulations/blob/main/Log/Images/2024-04-12-n01-Ej12-baldosa.png)  
 
+### Ejemplo 13: Cambio de orientación
+
 
 🚧 DEBUG 🚧  
 
