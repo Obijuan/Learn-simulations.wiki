@@ -712,7 +712,8 @@ Resultado:
 
 ### Ejemplo 14: Matriz de baldosas
 
-En este ejemplo se crea un suelo a base de baldosas iguales (1x1), alternando los colores amarillo y blanco
+En este ejemplo se crea un suelo a base de baldosas iguales (1x1), alternando los colores amarillo y blanco  
+El número de baldosas está parametrizado
 
 ```python
 """
