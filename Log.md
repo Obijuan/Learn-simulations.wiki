@@ -858,6 +858,8 @@ window.show(scene, size=PANTALLA)
 
 ### Ejemplo 16: Textura 10x10 en el suelo
 
+En este ejemplo se pone un suelo con una textura de 10x10. Como no he conseguido hacerlo igual que el array de baldosas, he creado una imagen haciendo copy&paste: ground_grid_10x10.jpg
+
 ```python
 """
   Dibujar una textura en el plano suelo (plano xz)
