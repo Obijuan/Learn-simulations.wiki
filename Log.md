@@ -573,12 +573,12 @@ Este es el resultado:
 
 ![](https://github.com/Obijuan/Learn-simulations/blob/main/Log/Images/2024-04-10-n10-Ej11-suelo-fondo.png)  
 
+# 2025-04-12
+
 🚧 DEBUG 🚧  
 
 * Ejemplo 12: Animación simple: mover un cubo
-  * (Ver ejemplo viz_timer)
-* Api Reference:
-  * https://fury.gl/dev/reference/index.html
-* En la Api reference se pueden ver todos los objetos disponibles... ¡Son muchos!  
+  * (Ver ejemplo viz_timer)  
+
 
 
