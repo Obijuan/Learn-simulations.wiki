@@ -778,6 +778,8 @@ Resultado:
 
 ![](https://github.com/Obijuan/Learn-simulations/blob/main/Log/Images/2024-04-12-n03-Ej13-Suelo-baldosas.png)  
 
+### Ejemplo 15: Textura 1x1 en el suelo
+
 🚧 DEBUG 🚧  
 
 * Ejemplo x: Animación simple: mover un cubo
