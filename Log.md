@@ -581,8 +581,7 @@ Partiendo del ejemplo anterior, colocamos una baldosa amarilla, de 1x1, sobre el
 
 ```python
 """
-  Dibujar un suelo en 3D con un sistema de coordenadas
-  Cambiar el color del fondo del escenario
+  Poner una baldosa amarilla de 1x1 en el suelo
 """
 
 import numpy as np
@@ -637,7 +636,9 @@ scene.SetBackground(1, 1, 1)
 window.show(scene, size=PANTALLA)
 ```
 
+Resultado:
 
+![](https://github.com/Obijuan/Learn-simulations/blob/main/Log/Images/2024-04-12-n01-Ej12-baldosa.png)  
 
 
 🚧 DEBUG 🚧  
