@@ -1109,6 +1109,10 @@ showm.start()
 
 ![](https://github.com/Obijuan/Learn-simulations/blob/main/Log/Images/2024-04-13-n07-Ej18-Baldosa-zoom.png)  
 
+### Dibujando a bajo nivel
+
+Ahora que ya sé manejar mínimamente Fury, voy a profundizar más sobre el bajo nivel. La idea es construir objetos básicos desde cero, usando puntos. Quiero ir aprendiendo todos los conceptos relacionados...
+
 🚧 DEBUG 🚧  
 
 
