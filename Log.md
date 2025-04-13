@@ -1031,8 +1031,6 @@ showm.start()
 
 🚧 DEBUG 🚧  
 
-* Ejemplo x: Animación simple: mover un cubo
-  * (Ver ejemplo viz_timer)  
 
 
 
