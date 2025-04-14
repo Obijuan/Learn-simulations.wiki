@@ -1212,7 +1212,29 @@ vertices = [p0, p1, p2]
 
 Además necesitamos definir la orientación del triángulo. Esto es, necesitamos saber cuál es la cara exterior y cuál la interior. Ahora de momento es un único triángulo, pero con varios de ellos se genera una superficie y hay que distinguir las caras que dan al exterior de las del interior
 
-La orientación la definimos mediante su **vector normal**.Es un vector perpendicular al triángulo que apunta hacia el **exterior**
+La orientación la definimos mediante su **vector normal**.Es un vector perpendicular al triángulo que apunta hacia el **exterior**. En el caso de este triángulo de ejemplo, su normal es el el eje z
+
+![](https://github.com/Obijuan/Learn-simulations/blob/main/Log/Images/2024-04-14-n03-triangulo-normal.svg)  
+
+La orientación la definimos mediante el orden de los vertices. Si el triángulo se dibuja en el orden P0, P1 y P2, la normal es el eje z. El triángulo queda entonces totalmente definido con el orden de los vértices, que definimos en la lista **triángulo**
+
+El triángulo se define, por tanto, con estas dos listas: una con todos los vértices, y otra con el órden de los vertices
+
+```python
+vertices = [
+  [0,0,0],
+  [1,0,0],
+  [0,1,0]
+]
+triangulo = [0, 1, 2]
+```
+La normal se usa para saber si la cara es visible o no. Se supone que es visible en la dirección hacia donde apunta la normal  
+Además, la normal se utiliza para determina la cantidad de luz que incide sobre la cara visible. Si la dirección de la luz incidente es paralela a la normal, significa que incide la máxima cantidad de luz, y por tanto brillará más. Por contra, si la luz incide con un ángulo menor, estará más oscura. En el caso de una incidencia de 90 grados, la cara NO recibe luz, y por tanto estará totalmente oscura
+
+### Ejemplo 20: Triángulo rectángulo apoyado en el suelo
+
+
+
 🚧 DEBUG 🚧  
 
 
