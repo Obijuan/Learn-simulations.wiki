@@ -1195,6 +1195,12 @@ showm.start()
 
 ![](https://github.com/Obijuan/Learn-simulations/blob/main/Log/Images/2024-04-14-n01-Ej19-Baldosa-plano-XY.png)  
 
+### Caso de estudio: Un triángulo
+
+Vamos al bajo nivel. La superficie mínima a dibujar es **el triángulo**. Para definirlo tenemos que especificar las coordenadas de sus **3 vértices**. Vamos a comenzar por el triángulo más sencillo: un triángulo rectángulo con un vértice en el origen de coordenadas (0,0,0) y los otros dos en los ejes x e y. Es por tanto un triángulo que está sobre el suelo (plano xy)
+
+![](https://github.com/Obijuan/Learn-simulations/blob/main/Log/Images/2024-04-14-n02-triangulo.svg)  
+
 🚧 DEBUG 🚧  
 
 
