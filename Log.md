@@ -1201,6 +1201,18 @@ Vamos al bajo nivel. La superficie mínima a dibujar es **el triángulo**. Para 
 
 ![](https://github.com/Obijuan/Learn-simulations/blob/main/Log/Images/2024-04-14-n02-triangulo.svg)  
 
+Para definir ese triángulo usamos una lista con los vértices:
+
+```python
+p0 = (0,0,0)
+p1 = (1,0,0)
+p2 = (0,1,0)
+vertices = [p0, p1, p2]
+```
+
+Además necesitamos definir la orientación del triángulo. Esto es, necesitamos saber cuál es la cara exterior y cuál la interior. Ahora de momento es un único triángulo, pero con varios de ellos se genera una superficie y hay que distinguir las caras que dan al exterior de las del interior
+
+La orientación la definimos mediante su **vector normal**.Es un vector perpendicular al triángulo que apunta hacia el **exterior**
 🚧 DEBUG 🚧  
 
 
