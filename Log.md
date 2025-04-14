@@ -1113,6 +1113,10 @@ showm.start()
 
 Ahora que ya sé manejar mínimamente Fury, voy a profundizar más sobre el bajo nivel. La idea es construir objetos básicos desde cero, usando puntos. Quiero ir aprendiendo todos los conceptos relacionados...
 
+# 2025-04-14
+
+### Superficie mínima: Un triángulo
+
 🚧 DEBUG 🚧  
 
 
