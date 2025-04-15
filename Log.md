@@ -1393,7 +1393,7 @@ showm.start()
 
 Ahora vemos el triángulo de la parte inferior, y es también visible
 
-![](https://github.com/Obijuan/Learn-simulations/blob/main/Log/Images/2024-04-15-n01-Ej-21-triangulo-sup.png)  
+![](https://github.com/Obijuan/Learn-simulations/blob/main/Log/Images/2024-04-15-n02-Ej-21-triangulo-inf.png)  
 
 🚧 DEBUG 🚧  
 
