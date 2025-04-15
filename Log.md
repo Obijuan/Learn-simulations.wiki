@@ -1509,10 +1509,10 @@ Si miramos desde abajo el triángulo NO SE VE. Porque la normal apunta hacia el 
 
 ![](https://github.com/Obijuan/Learn-simulations/blob/main/Log/Images/2024-04-15-n05-Ej-22-triangulo-stl.png)  
 
+### Ejemplo 23: Dibujar una línea
 
 🚧 DEBUG 🚧   
 
-* Dibujar una línea
 * Dibujar un grid de líneas!
 
 
