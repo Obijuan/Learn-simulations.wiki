@@ -1395,10 +1395,52 @@ Ahora vemos el triángulo de la parte inferior, y es también visible
 
 ![](https://github.com/Obijuan/Learn-simulations/blob/main/Log/Images/2024-04-15-n02-Ej-21-triangulo-inf.png)  
 
-🚧 DEBUG 🚧  
+### Experimento 1: Dibujar triángulo en FreeCAD
 
-* Triángulo en Freecad
-* Exportar a STL ascii
+Vamos a dibujar esta superficie mínima, el triángulo en FreeCAD. Utilizaremos los mismos vértices y la misma orientación que en el ejemplo anterior
+
+![](https://github.com/Obijuan/Learn-simulations/blob/main/Log/Images/2024-04-15-n03-Ej-22-triangulo-freecad.png)  
+
+Lo dibujamos en Freecad en el banco de trabajo Draft, utilizando una **polilinea** que genera un objeto de tipo Wire. Los puntos de esta polilínea son los vértices del triángulo, y se ha dibujado **en sentido antihorario** para que la normal apunte hacia arriba y la cara superior sea la visible
+
+Activamos el **Grid** y situamos un vértice en el origen y los otros dos en el grid, a la distancia de 1mm (1 unidad)
+
+Exportamos el triángulo en **formato STL**, tanto **binario** como en **ascii**
+
+* Experimen-01-triangle.slt: Binario
+* Experimen-01-triangle.asl: Ascii
+
+### Experimento 2: Visualizando el triángulo STL
+
+El triángulo en STL ascii (ast) es un fichero de texto que se puede ver. Este es su contenido:
+
+```
+solid Mesh
+  facet normal 0.000000 0.000000 1.000000
+    outer loop
+      vertex 0.000000 1.000000 0.000000
+      vertex 0.000000 0.000000 0.000000
+      vertex 1.000000 0.000000 0.000000
+    endloop
+  endfacet
+endsolid Mesh
+```
+Comprobamos que efectivamente la normal es el eje z, y los vértices que tiene definidos son los que teníamos del anterior triángulo: un vértice en el origen, otro en el eje x, y otro en el y
+
+```stl
+solid Mesh
+  facet normal 0.000000 0.000000 1.000000
+    outer loop
+      vertex 0.000000 1.000000 0.000000
+      vertex 0.000000 0.000000 0.000000
+      vertex 1.000000 0.000000 0.000000
+    endloop
+  endfacet
+endsolid Mesh
+```
+
+
+🚧 DEBUG 🚧  
 * Visualizar desde la wiki (con markdown para stl)  
 * Importar desde fury. Si no funciona el ascii stl, usamos stl puro
 
