@@ -1310,9 +1310,12 @@ Si rotamos la cámara y miramos la parte inferior del triángulo, veremos que **
 
 ![](https://github.com/Obijuan/Learn-simulations/blob/main/Log/Images/2024-04-14-n05-Ej-20-triangulo-no-visible.png)  
 
+# 2025-04-15
+
+### Ejemplo 21: Triángulo rectángulo con doble cara
+
 🚧 DEBUG 🚧  
 
-* Ejemplo 21: Triángulo con dos lados externos
 * Triángulo en Freecad
 * Exportar a STL ascii
 * Visualizar desde la wiki (con markdown para stl)  
