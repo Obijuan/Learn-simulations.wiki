@@ -1608,6 +1608,8 @@ showm.start()
 
 ![](https://github.com/Obijuan/Learn-simulations/blob/main/Log/Images/2024-04-15-n07-Ej-24-polylinea.png)  
 
+### Ejemplo 25: Dibujar dos líneas
+
 🚧 DEBUG 🚧   
 
 * Dibujar un grid de líneas!
