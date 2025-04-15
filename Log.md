@@ -1503,11 +1503,15 @@ showm.start()
 
 Este es el resultado:
 
+![](https://github.com/Obijuan/Learn-simulations/blob/main/Log/Images/2024-04-15-n04-Ej-22-triangulo-stl.png)  
 
+Si miramos desde abajo el triángulo NO SE VE. Porque la normal apunta hacia el eje z
+
+![](https://github.com/Obijuan/Learn-simulations/blob/main/Log/Images/2024-04-15-n05-Ej-22-triangulo-stl.png)  
 
 
 🚧 DEBUG 🚧   
-* Importar desde fury. Si no funciona el ascii stl, usamos stl puro
+
 
 
 
