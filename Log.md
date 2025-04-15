@@ -1512,6 +1512,8 @@ Si miramos desde abajo el triángulo NO SE VE. Porque la normal apunta hacia el 
 
 🚧 DEBUG 🚧   
 
+* Dibujar una línea
+* Dibujar un grid de líneas!
 
 
 
