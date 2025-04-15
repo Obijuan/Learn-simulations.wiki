@@ -1564,7 +1564,7 @@ Dibujar una línea 3D, uniendo sus 4 puntos
 
 ```python
 """
-  Dibujar una poly-línea en el plano xy
+  Dibujar una poly-línea de 4 puntos
 """
 
 import numpy as np
