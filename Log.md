@@ -1427,6 +1427,8 @@ endsolid Mesh
 ```
 Comprobamos que efectivamente la normal es el eje z, y los vértices que tiene definidos son los que teníamos del anterior triángulo: un vértice en el origen, otro en el eje x, y otro en el y
 
+El markdown de la wiki tiene un visualizador de STL:
+
 ```stl
 solid Mesh
   facet normal 0.000000 0.000000 1.000000
@@ -1438,10 +1440,16 @@ solid Mesh
   endfacet
 endsolid Mesh
 ```
+Comprobamos que al rotar el triángulo, sólo se ve su cara superior, pero no por abajo
 
+### Ejemplo 22: Leer el triángulo desde el STL
 
-🚧 DEBUG 🚧  
-* Visualizar desde la wiki (con markdown para stl)  
+En este ejemplo leemos el fichero STL creado en el experimento 1 y lo renderizamos en Fury. Además obtenemos sus vértices y los pintamos de amarillo. El triángulo le asignamos el color naranja
+
+```python
+```
+
+🚧 DEBUG 🚧   
 * Importar desde fury. Si no funciona el ascii stl, usamos stl puro
 
 
