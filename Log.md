@@ -1774,4 +1774,6 @@ lines = [np.array([[-L, y, 0], [L, y, 0]]) for y in y_coords]
 
 print(lines)
 ```
+* Otro ejemplo: Un tetraedro
+* Otro ejemplo: Un cubo
 
