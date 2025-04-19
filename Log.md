@@ -1763,6 +1763,15 @@ showm.start()
 
 🚧 DEBUG 🚧   
 
+* Mismo ejemplo que el 26, pero con bucles (refactorizar con ia)  
+```python
+import numpy as np
 
+L = 10  # Asumo que L está definido en algún lugar de tu código
 
+y_coords = np.arange(-10, 11)
+lines = [np.array([[-L, y, 0], [L, y, 0]]) for y in y_coords]
+
+print(lines)
+```
 
