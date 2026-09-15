@@ -419,4 +419,58 @@ Esta es la pinta que tiene, cuando la bola está en el suelo
 
 ![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-15_img28-Ej10-suelo-grid.png)  
 
+### Ejemplo 11: Iluminando la bola
+
+Se pueden añadir fuentes de luz en nuestro mundo, adicionales a la que ya hay, que llamamos sol. Hay de muchos tipos. Vamos a usar un **foco** que está sobre la bola, a una distancia fija, y que lo sigue en todo momento. Esto produce un efecto muy interesante y realista
+
+Las luces se añaden con la etiqueta `light`. Asignamos el valor `"trackcom"` al atributo `mode` para que el foco se fije al centro de gravedad de la bola. Con el atributo `pos` indicamos su posición: Encima de la bola
+
+* **11-ground-grid-light.xml**
+
+```xml
+<mujoco model="Ejemplo 11">
+  
+  <!-- Recursos -->
+  <asset>
+
+    <!-- Establecer textura de "ajedrez"-->
+    <texture name="grid" type="2d"
+      builtin="checker" width="512" height="512"/>
+    <!-- Definir un material etiquetado como "satinado" -->
+    <!-- que incluye un "grid" -->
+    <material name="azulejos" reflectance=".2" texture="grid"/>
+  </asset>
+
+
+  <worldbody>
+
+    <!-- Suelo del mundo -->
+    <!-- Suelo a cuadrados con reflejos -->
+    <geom type="plane" size="0 0 1" material="azulejos"/> 
+
+    <!-- Colocar una luz encima de la bola, a una distancia 
+         fija de su centro de masas. Es decir, que 
+         "sigue" a la bola: ES UN FOCO! -->
+    <light pos="0 0 2.6" mode="trackcom"/>
+
+    <!-- Bola libre  -->
+    <body pos="0 0 2">
+      <geom type="sphere" size="0.2"/>
+      <joint type="free"/>
+    </body>
+    
+  </worldbody>
+</mujoco>
+```
+
+Así es como se ve la bola al arrancar la simulación. Vemos su parte superior cómo está iluminada, y la sombra que proyecta en los azulejos
+
+![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-15_img29-Ej11-luz-ini.png)  
+
+Esta sombra se va haciendo más pequeña y más intensa a medida que la bola se acerca al suelo. También se puede ver el "halo" de luz reflejado en el suelo, y cómo cada vez es también más intenso
+
+![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-15_img30-Ej11-luz-final.png)  
+
+
+
 🚧 TODO 🚧
