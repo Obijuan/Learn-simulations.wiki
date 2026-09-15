@@ -228,6 +228,16 @@ Al cabo de un tiempo vemos cómo la bola se ha desplazado en el sentido negativo
 
 ![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-15_img17-Ej05-bola-cayendo.png)  
 
+Podemos comprobar cuantitativamente la posición de la bola mientras cae. Para ello nos vamos a la pestaña **Inspector** y desplegamos la que pone **State**. Ahí seleccionamos las variables que queremos ver: TIME y QPOS
+
+![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-15_img18-Ej05-inspector.png)  
+
+Hacemos scroll hacia abajo y corremos la simulación. Veremos cómo la variable QPOS[2], que se corresponde con la coordenada Z, comienza a decrementarse
+
+![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-15_img19-Ej05-inspector.png)  
+
+
+
 
 
 🚧 TODO 🚧
