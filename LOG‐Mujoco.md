@@ -42,6 +42,10 @@ Al cabo de **1s** está en esta posición:
 
 ![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-15_img04-mujoco-humanoid-1s.png)  
 
+y así queda al cabo de **2s**
 
+![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-15_img05-mujoco-humanoid-2s.png)  
+
+Es realmente impresionante este simulador...
 
 
