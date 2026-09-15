@@ -336,6 +336,9 @@ Pausamos la simulación para ver la posición inicial de la bola. También movem
 
 ![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-15_img25-Ej08-bola-suelo.png)  
 
+La bola cae hasta el suelo
+
+![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-15_img26-Ej08-bola-suelo-final.png)  
 
 
 🚧 TODO 🚧
