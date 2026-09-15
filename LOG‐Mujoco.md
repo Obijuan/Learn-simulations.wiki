@@ -159,7 +159,39 @@ El cilindro rojo es el **eje X** y el azul el **eje Z**. Si rotamos la escena us
 
 Estos colores de los ejes son **estándares** y en aplicaciones como **FreeCAD** se usan los mismos
 
+### Ejemplo 4: Cuerpo esférico dentro del mundo
 
+Ahora dentro de nuestro mundo queremos colocar un **cuerpo** que es esférico. Utilizamos la palabra clave `body` para definirlo, y `geom` para indicar que su geometría es una esfera
 
+* **04-body-esfera.xml**
+
+```xml
+<mujoco model="example">
+  
+
+  <!-- Mundo a simular -->
+  <worldbody>
+   
+    <!-- Demtro del mundo, que no tiene ahora ninguna geometría,
+         Metermos un Cuerpo, con geometría esférica 
+         Este cuerpo, por defecto, esta ANCLADO al mundo
+         Y por tanto tantopoco se ve afectado por la gravedad
+    -->
+    <body>
+      <geom type="sphere" size="0.2"/>
+    </body>
+    
+  </worldbody>
+
+</mujoco>
+```
+
+Al probarlo vemos que el resultado es el mismo: aparece una esfera que NO está afectada por la gravedad. En la parte de la derecha, en el panel **Explorer** podemos ver el árbol de componentes que tenemos montado. Ahora dentro del mundo hay un **cuerpo** que está asociado a una geometría
+
+![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-15_img15-Ej04-body-esfera.png)  
+
+El efecto es el mismo, pero semánticamente la cosa cambia. Tenemos definido un mundo que representa el "vacío" (No tiene ninguna geomtría). Y dentro de este mundo hay un **cuerpo** esférico **ANCLADO** al mundo
+
+Por defecto, todos los objetos son elementos independientes del mundo, pero si no se especifica lo contrario, están **anclados** al mundo, y por tanto NO se ven afectamos por la gravedad
 
 🚧 TODO 🚧
