@@ -74,6 +74,29 @@ Al activar la simulación la caja empieza a caer hasta llegar al suelo
 
 ![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-15_img07-Caja-suelo.png)  
 
+## Ejemplo 2: Otra caja
+
+La documentación de mujoco se encuentra en este enlace: https://mujoco.readthedocs.io/en/stable/overview.html
+
+Este es el mismo ejemplo de la caja, sacado de ahí:
+
+* **02-caja.xml**
+
+```xml
+<!-- Caja "hola mundo"-->
+
+<mujoco>
+  <worldbody>
+    <light diffuse=".5 .5 .5" pos="0 0 3" dir="0 0 -1"/>
+    <geom type="plane" size="1 1 0.1" rgba=".9 0 0 1"/>
+    <body pos="0 0 1">
+      <joint type="free"/>
+      <geom type="box" size=".1 .2 .3" rgba="0 .9 0 1"/>
+    </body>
+  </worldbody>
+</mujoco>
+```
+
 
 
 🚧 TODO 🚧
