@@ -157,6 +157,7 @@ El cilindro rojo es el **eje X** y el azul el **eje Z**. Si rotamos la escena us
 
 ![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-15_img14-Ej03-frame.png)  
 
+Estos colores de los ejes son **estándares** y en aplicaciones como **FreeCAD** se usan los mismos
 
 
 
