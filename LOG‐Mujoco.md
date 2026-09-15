@@ -194,4 +194,10 @@ El efecto es el mismo, pero semánticamente la cosa cambia. Tenemos definido un 
 
 Por defecto, todos los objetos son elementos independientes del mundo, pero si no se especifica lo contrario, están **anclados** al mundo, y por tanto NO se ven afectamos por la gravedad
 
+## Ejemplo 5: Bola en caida libre
+
+Si queremos que nuestro cuerpo bola sea un elemento **libre**, que no se encuentre **anclado** de ninguna manera al mundo, definimos una articulación de tipo **free**. Esto significa que el cuerpo tiene un total de 6 grados de libertad (3 de posición y 3 de orientación). Y todos ellos están LIBRES. Ahora es el mundo el que interacciona con este objeto cambiando su posición y velocidad con el avance del tiempo
+
+
+
 🚧 TODO 🚧
