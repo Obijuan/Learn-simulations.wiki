@@ -97,6 +97,15 @@ Este es el mismo ejemplo de la caja, sacado de ahí:
 </mujoco>
 ```
 
+Aquí vemos la caja en $t=0$, antes de caer
+
+![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-15_img08-Caja2-ini.png)  
+
+Y aquí ya ha caido:
+
+![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-15_img09-Caja2-suelo.png)  
+
+
 
 
 🚧 TODO 🚧
