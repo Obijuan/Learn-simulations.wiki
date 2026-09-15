@@ -226,6 +226,8 @@ Al cargarlo en el simulador vemos que efectamente la bola cae. Inicialmente, cua
 
 Al cabo de un tiempo vemos cómo la bola se ha desplazado en el sentido negativo del eje z. Es decir, que "cae"
 
+![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-15_img17-Ej05-bola-cayendo.png)  
+
 
 
 🚧 TODO 🚧
