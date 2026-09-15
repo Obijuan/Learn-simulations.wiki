@@ -68,4 +68,6 @@ Antes de leer la documentación voy a hacer experimentos. Primero definimos una 
 
 Si cargamos este fichero en **mujoco-studio** y paramos la simulación en $t=0$, esto es lo que vemos:
 
+![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-15_img06-Caja-ini.png)  
+
 
