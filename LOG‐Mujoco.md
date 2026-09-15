@@ -30,5 +30,9 @@ Y nos aparece esto:
 
 ![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-15_img01-mujoco-ini.png)  
 
+Vamos a cargar un primer modelo. Pinchamos en **File/Open Model File**. Nos vamos al directorio de mujoco donde están los modelos, que en mi caso está en `~/Bin/mujoco-3.13.0/model/humanoid`. Seleccionamos el archivo `humanoid.xml` y pulsamos en **OK**
+
+![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-15_img02-mujoco-load.png)  
+
 
 
