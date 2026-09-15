@@ -377,5 +377,46 @@ En esta imagaen la bola ya ha caido al suelo. Podemos ver cómo se refleja liger
 
 ![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-15_img27-Ej09-suelo-brillo.png)  
 
+10 Suelo con grid
+
+Sobre el suelo se pueden poner texturas, bien leidas de un fichero o bien generadas. Vamos a poner una retícula generada, similar a un tablero de ajedrez. Para definir la textura se usa la palabra clave `texture` dentro de `asset`. Luego se referencia desde el material
+
+* **10-ground-grid.xml**
+
+```xml
+<mujoco model="Ejemplo 9">
+  
+  <!-- Recursos -->
+  <asset>
+
+    <!-- Establecer textura de "ajedrez"-->
+    <texture name="grid" type="2d"
+      builtin="checker" width="512" height="512"/>
+    <!-- Definir un material etiquetado como "satinado" -->
+    <!-- que incluye un "grid" -->
+    <material name="satinado" reflectance=".2" texture="grid"/>
+  </asset>
+
+
+  <worldbody>
+
+    <!-- Suelo del mundo -->
+    <!-- Se le da un aspecto "brillante", como si fuese -->
+    <!-- un azulejo limpio -->
+    <geom type="plane" size="0 0 1" material="satinado"/> 
+
+    <!-- Bola libre  -->
+    <body pos="0 0 2">
+      <geom type="sphere" size="0.2"/>
+      <joint type="free"/>
+    </body>
+    
+  </worldbody>
+</mujoco>
+```
+
+Esta es la pinta que tiene, cuando la bola está en el suelo
+
+![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-15_img28-Ej10-suelo-grid.png)  
 
 🚧 TODO 🚧
