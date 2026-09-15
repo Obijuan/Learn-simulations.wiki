@@ -474,3 +474,7 @@ Esta sombra se va haciendo más pequeña y más intensa a medida que la bola se 
 
 
 🚧 TODO 🚧
+* Dar color a la bola (roja?) con rgb. O tal vez el mismo color que el humanoide...
+* Poner material a la bola... (mismo que el del humanoide?)
+* Dar color a los zulejos con rgb1 y rgb2
+
