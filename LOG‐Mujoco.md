@@ -34,5 +34,10 @@ Vamos a cargar un primer modelo. Pinchamos en **File/Open Model File**. Nos vamo
 
 ![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-15_img02-mujoco-load.png)  
 
+Nos aparece el robot humanoide, que es impresionante, al que se le aplica la física y empieza a caer. Inicialmente se ve esto:
+
+![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-15_img03-mujoco-humanoid-ini.png)  
+
+
 
 
