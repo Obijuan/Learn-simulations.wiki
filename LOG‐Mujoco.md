@@ -198,6 +198,34 @@ Por defecto, todos los objetos son elementos independientes del mundo, pero si n
 
 Si queremos que nuestro cuerpo bola sea un elemento **libre**, que no se encuentre **anclado** de ninguna manera al mundo, definimos una articulación de tipo **free**. Esto significa que el cuerpo tiene un total de 6 grados de libertad (3 de posición y 3 de orientación). Y todos ellos están LIBRES. Ahora es el mundo el que interacciona con este objeto cambiando su posición y velocidad con el avance del tiempo
 
+* **05-falling-ball.xml**
+
+```xml
+<!-- Damos un nombre al ejemplo, que se mostrará en la
+     parte superior de la ventana de mujoco studio -->
+<mujoco model="Ejemplo 5">
+  
+  <!-- Mundo a simular -->
+  <worldbody>
+   
+    <!-- Bola en el origen -->
+    <body>
+      <geom type="sphere" size="0.2"/>
+
+      <!-- Es un objeto LIBRE -->
+      <joint type="free"/>
+    </body>
+    
+  </worldbody>
+</mujoco>
+```
+
+Al cargarlo en el simulador vemos que efectamente la bola cae. Inicialmente, cuando $t=0$, está sobre el origen. En la parte de la derecha vemos el nuevo árbol. El cuerpo tiene **una geometría** y una **articulación** mediante la cual está unida al mundo. En este caso es una articulación que quita todas las restricciones
+
+![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-15_img16-Ej05-bola-ini.png)  
+
+Al cabo de un tiempo vemos cómo la bola se ha desplazado en el sentido negativo del eje z. Es decir, que "cae"
+
 
 
 🚧 TODO 🚧
