@@ -8,6 +8,8 @@ Este simulador dispone de la aplicación **mujoco-studio** que permite cargar un
 
 La página de github de mujoco es esta: https://github.com/google-deepmind/mujoco
 
+## Puesta en marcha
+
 Para hacer la primera prueba nos vamos a la página de releases: `https://github.com/google-deepmind/mujoco/releases` y nos descargamos la última versión, que actualmente es la 3.13.0. Me bajo el paquete: `mujoco-3.13.0-linux-x86_64.tar.gz`. Lo descomprimo en el directorio `~/Bin`
 
 Lo ejecuto desde el directorio de ejemplos de este log, que inicialmente está vacío:
