@@ -8,4 +8,27 @@ Este simulador dispone de la aplicación **mujoco-studio** que permite cargar un
 
 La página de github de mujoco es esta: https://github.com/google-deepmind/mujoco
 
-Para hacer la primera prueba nos vamos a la página de releases: `https://github.com/google-deepmind/mujoco/releases` y nos descargamos la última versión, que actualmente es la 3.13.0. Me bajo el paquete: `mujoco-3.13.0-linux-x86_64.tar.gz`
+Para hacer la primera prueba nos vamos a la página de releases: `https://github.com/google-deepmind/mujoco/releases` y nos descargamos la última versión, que actualmente es la 3.13.0. Me bajo el paquete: `mujoco-3.13.0-linux-x86_64.tar.gz`. Lo descomprimo en el directorio `~/Bin`
+
+Lo ejecuto desde el directorio de ejemplos de este log, que inicialmente está vacío:
+
+```bash
+obijuan@JANEL:~/Develop/Learn-simulations/wiki/LOG-Mujoco/examples$ ~/Bin/mujoco-3.13.0/bin/mujoco_studio 
+Using 'soft' CircularBuffer (49152 KiB)
+FEngine (64 bits) created at 0x620f4f2324b0 (threading is enabled)
+FEngine resolved backend: OpenGL
+[Intel], [Mesa Intel(R) Iris(R) Xe Graphics (TGL GT2)], [4.6 (Core Profile) Mesa 25.2.8-0ubuntu0.24.04.2], [4.60]
+Feature level: 3
+Active workarounds: 
+vao_doesnt_store_element_array_buffer_binding
+disable_invalidate_framebuffer
+allow_read_only_ancillary_feedback_loop
+Backend feature level: 3
+FEngine feature level: 1
+```
+Y nos aparece esto:
+
+![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-15_img01-mujoco-ini.png)  
+
+
+
