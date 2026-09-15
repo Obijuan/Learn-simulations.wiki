@@ -340,5 +340,8 @@ La bola cae hasta el suelo
 
 ![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-15_img26-Ej08-bola-suelo-final.png)  
 
+### Ejemplo 9: Suelo con brillo
+
+Vamos a hacer que el suelo sea más bonito. Para ello aumentamos su brillo, para que refleje ligeramente la luz. Los materiales se definen dentro de la etiqueta `asset`. Usamos la propiedad `reflectance`
 
 🚧 TODO 🚧
