@@ -105,6 +105,13 @@ Y aquí ya ha caido:
 
 ![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-15_img09-Caja2-suelo.png)  
 
+## Modelando
+
+Vamos a ir poco aprendiendo a modelar. Empezamos primero por el concepto **body**. Un cuerpo es algo que tiene posición, velocidad y masa. Es lo mínimo que se puede simular. NO hace falta que tenga una forma. La simulación lo que calcula es la posición y velocidades de su centro de masa. Trata el cuerpo como un **punto**
+
+Para poder "Ver" el cuerpo, y sobre todo, que pueda **colisionar** con otros cuerpos, a cada cuerpo se le asigna **una o varias** geometrías
+
+
 
 
 
