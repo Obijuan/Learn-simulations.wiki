@@ -113,6 +113,52 @@ Para poder "Ver" el cuerpo, y sobre todo, que pueda **colisionar** con otros cue
 
 ### Ejemplo 3
 
+Empezamos por definir el mundo más simple posible. Uno que sólo contenga una geometría tipo **esfera**
+
+* **03-esfera.xml**
+
+```xml
+<mujoco model="example">
+  
+
+  <!-- Mundo a simular -->
+  <worldbody>
+   
+    <!-- Definir una geometria: esfera de radio=0.2 -->
+    <!-- Está asociada al "mundo". O mejor dicho, nuestro
+         mundo es una "esfera" situada en el origen 
+         No es un "objeto" independiente. Es el mundo. Y por tanto
+         NO está afectado por la gravedad
+         -->
+    <geom type="sphere" size="0.2"/>
+
+  </worldbody>
+
+</mujoco>
+```
+
+Este mundo está definido con una geometría de esfera. Es decir, que hay una esfera. Como esta esfera está asociada al mundo, **NO** le afecta la gravedad. Cargamos el modelo en **mujoco-studio** y aunque le demos a **RUN** para simular vemos que la esfera NO cae. Hay gravedad definida, pero NO afecta a este mundo, que está fijo
+
+![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-15_img10-Ej03-geom-sfera.png)  
+
+La geometría (esfera) está por defecto en la posición (0, 0, 0). Es decir, en el origen. Para comprobarlo pinchamos en **Rendedir** y abrimos el desplegable **Frame**
+
+![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-15_img11-Ej03-frame.png)
+
+Seleccionamos **world**
+
+![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-15_img12-Ej03-frame.png)  
+
+Nos aparece el **sistema de referencia** del mundo, que está en la posición (0, 0, 0)
+
+![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-15_img13-Ej03-frame.png)  
+
+El cilindro rojo es el **eje X** y el azul el **eje Z**. Si rotamos la escena usando con el **botón izquierdo del ratón** y arrastrando, veremos el **eje Y**, que es un cilindro verde
+
+![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-15_img14-Ej03-frame.png)  
+
+
+
 
 
 🚧 TODO 🚧
