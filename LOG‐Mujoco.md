@@ -344,4 +344,38 @@ La bola cae hasta el suelo
 
 Vamos a hacer que el suelo sea más bonito. Para ello aumentamos su brillo, para que refleje ligeramente la luz. Los materiales se definen dentro de la etiqueta `asset`. Usamos la propiedad `reflectance`
 
+* **09-ground-material.xml**
+
+```xml
+<mujoco model="Ejemplo 9">
+  
+  <!-- Recursos -->
+  <asset>
+    <!-- Definir un material etiquetado como "satinado" -->
+    <!-- Activar el reflejo -->
+    <material name="satinado" reflectance=".2"/>
+  </asset>
+
+  <worldbody>
+
+    <!-- Suelo del mundo -->
+    <!-- Se le da un aspecto "brillante", como si fuese -->
+    <!-- un azulejo limpio -->
+    <geom type="plane" size="0 0 1" material="satinado"/> 
+
+    <!-- Bola libre  -->
+    <body pos="0 0 2">
+      <geom type="sphere" size="0.2"/>
+      <joint type="free"/>
+    </body>
+    
+  </worldbody>
+</mujoco>
+```
+
+En esta imagaen la bola ya ha caido al suelo. Podemos ver cómo se refleja ligeramente
+
+![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-15_img27-Ej09-suelo-brillo.png)  
+
+
 🚧 TODO 🚧
