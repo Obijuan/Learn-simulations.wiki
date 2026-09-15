@@ -52,5 +52,20 @@ Es realmente impresionante este simulador...
 
 ## Primer modelo: Una caja
 
+Antes de leer la documentación voy a hacer experimentos. Primero definimos una **caja** situada en un universo donde hay un **suelo**. La caja está situada inicialmente en el "aire"
+
+```xml
+<mujoco model="caja">
+  <worldbody>
+    <geom name="suelo" type="plane" size="5 5 0.1" rgba="0.8 0.8 0.8 1"/>
+    <body name="caja" pos="0 0 5">
+      <freejoint/>
+      <geom type="box" size="0.2 0.2 0.2" rgba="0.2 0.6 0.9 1" mass="1.0"/>
+    </body>
+  </worldbody>
+</mujoco>
+```
+
+Si cargamos este fichero en **mujoco-studio** y paramos la simulación en $t=0$, esto es lo que vemos:
 
 
