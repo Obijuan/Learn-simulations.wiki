@@ -307,7 +307,34 @@ A raiz de ese impacto la bola se mueve hacia el sentido del eje y, y ahora ya s�
 
 ![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-15_img24-Ej07-bola-bola-sigue-cayendo.png)  
 
+## Ejemplo 8: Bola cayendo al suelo
 
+Vamos a colocar un **suelo** en nuestro mundo. Lo hacemos definiendo una geometría de tipo `plane`. Como tamaño pasamos el parámetro `size="0 0 1"` que define un plano infinito en x,y
+
+* **08-ground.xml**
+
+```xml
+<mujoco model="Ejemplo 8">
+  
+
+  <worldbody>
+   
+    <!-- Suelo del mundo. Es un plano INFINITO -->
+    <geom type="plane" size="0 0 1"/> 
+
+    <!-- Bola libre  -->
+    <body pos="0 0 2">
+      <geom type="sphere" size="0.2"/>
+      <joint type="free"/>
+    </body>
+    
+  </worldbody>
+</mujoco>
+```
+
+Pausamos la simulación para ver la posición inicial de la bola. También movemos la cámara para que se vea el horizonte
+
+![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-15_img25-Ej08-bola-suelo.png)  
 
 
 
