@@ -236,6 +236,77 @@ Hacemos scroll hacia abajo y corremos la simulación. Veremos cómo la variable 
 
 ![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-15_img19-Ej05-inspector.png)  
 
+### Ejemplo 6: Bola sobre Bola
+
+El universo en el que se hace la simulación es **PERFECTO**. Para demostrarlo vamos a situar una **esfera** en el mundo, y vamos a dejar caer otra esfera igual sobre ella
+
+* **06-ball-ball.xml**
+
+```xml
+<mujoco model="Ejemplo 6">
+  
+  <worldbody>
+   
+    <!-- En el mundo hay una bola FIJA en el origen -->
+    <geom type="sphere" size="0.2"/> 
+
+    <!-- Bola libre a 2m de la bola del mundo -->
+    <body pos="0 0 2">
+      <geom type="sphere" size="0.2"/>
+      <joint type="free"/>
+    </body>
+    
+  </worldbody>
+</mujoco>
+```
+
+La clave está en que la bola que cae está situada, inicialmente, exactamente 2 metros por encima de la bola del mundo. Está **perfectamente alineada** con la bola base. Partimos de este escenario y dejamos caer la bola
+
+![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-15_img20-Ej06-bola-bola-ini.png)  
+
+Al cabo de un tiempo **choca** con la bola mundo, y rebota mínimamente, pero lo hace en el **eje z**. NO HAY COMPONENTES X ni Y. Por ello, al final, la bola libre permanece perfectamente **encima** de la bola base
+
+![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-15_img21-Ej06-bola-bola-fin.png)  
+
+### Ejemplo 7: Bola contra bola
+
+Repetimos el experimento, pero ahora movemos la bola libre un **pelín** en el sentido positivo del eje y, para que sus ejes z NO queden perfectamente alineados
+
+* **07-ball-ball-no-perfect.xml**
+
+```xml
+<mujoco model="Ejemplo 7">
+  
+  <worldbody>
+   
+    <!-- En el mundo hay una bola FIJA en el origen -->
+    <geom type="sphere" size="0.2"/> 
+
+    <!-- Bola libre a 2m de la bola del mundo -->
+    <!-- Ya no está alineada en el eje z. La desplazamos un pelín 
+         hacia el lado positivo del eje y. Ahora la bola libre
+         no conseguirá el equilibrio, y terminará cayendo al vacío --> 
+    <body pos="0 0.1 2">
+      <geom type="sphere" size="0.2"/>
+      <joint type="free"/>
+    </body>
+    
+  </worldbody>
+</mujoco>
+```
+
+El comienzo es igual que antes: la bola libre comienza en caida libre. Aunque ahora vemos que su posición y es 0.1, en vez de 0
+
+![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-15_img22-Ej07-bola-bola-caida-libre.png)  
+
+En momento determina se produce el **impacto**
+
+![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-15_img23-Ej07-bola-bola-impacto.png)  
+
+A raiz de ese impacto la bola se mueve hacia el sentido del eje y, y ahora ya sí que continúa cayendo
+
+![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-15_img24-Ej07-bola-bola-sigue-cayendo.png)  
+
 
 
 
