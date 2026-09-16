@@ -571,9 +571,59 @@ Este es el resultado:
 
 ![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-16_img02-Ej13-ground-color.png)  
 
+### Ejemplo 14: Cambiando el color del cielo
 
+Para establecer el color del cielo utilizamos la etiqueta `texture` e indicando que el tipo es `type="skybox"`
+
+* **14-cielo.xml**
+
+```xml
+<mujoco model="Ejemplo 14">
+  
+  <!-- Recursos -->
+  <asset>
+
+    <!-- Establecer textura de "ajedrez",
+         con dos colores: "azul apagado" y "gris" -->
+    <texture name="grid" type="2d"
+      builtin="checker" width="512" height="512"
+      rgb1="0 0 .1" rgb2=".3 .3 .3" />
+
+    <!-- Establecer el color del cielo -->
+    <texture type="skybox" builtin="gradient" 
+      rgb1="0 0 1" rgb2="0 0 1" 
+      width="32" height="512"/>
+
+    <!-- Definir un material etiquetado como "satinado" -->
+    <!-- que incluye un "grid" -->
+    <material name="azulejos" reflectance=".2" texture="grid"/>
+  </asset>
+
+  <worldbody>
+
+    <!-- Suelo del mundo -->
+    <!-- Suelo a cuadrados con reflejos -->
+    <geom type="plane" size="0 0 1" material="azulejos"/> 
+
+    <!-- Colocar una luz encima de la bola, a una distancia 
+         fija de su centro de masas. Es decir, que 
+         "sigue" a la bola: ES UN FOCO! -->
+    <light pos="0 0 2.6" mode="trackcom"/>
+
+    <!-- Bola libre: De color rojo  -->
+    <body pos="0 0 2">
+      <geom type="sphere" size="0.2"
+            rgba="1 0 0 1" />
+      <joint type="free"/>
+    </body>
+    
+  </worldbody>
+</mujoco>
+```
+
+![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-16_img03-Ej14-sky.png)  
 
 
 🚧 TODO 🚧
-* Cielo
+
 
