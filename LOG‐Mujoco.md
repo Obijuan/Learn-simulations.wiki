@@ -471,7 +471,11 @@ Esta sombra se va haciendo más pequeña y más intensa a medida que la bola se 
 
 ![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-15_img30-Ej11-luz-final.png)  
 
+# Miércoles, 16-Sep-2026
 
+### Ejemplo 12: Cambiando el color de la bola
+
+![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-16_img01-Ej12-red-ball.png)  
 
 🚧 TODO 🚧
 * Dar color a la bola (roja?) con rgb. O tal vez el mismo color que el humanoide...
