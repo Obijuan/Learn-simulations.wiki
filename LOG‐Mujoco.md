@@ -521,10 +521,58 @@ La bola la ponemos de **color rojo** con `rgba="1 0 0 1". Ahora se ve mucho mejo
 
 ![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-16_img01-Ej12-red-ball.png)  
 
+### Ejemplo 13: Cambiando el color de los azulejos
+
+Para resaltar más el escenario vamos a darle un poco de color a los azulejos. Eso lo hacemos con las propiedades `rgb1` y `rgb2`, que se corresponden con el color de los dos tipos de azulejos. Vamos a dejar uno de color azul apagado `rgb1="0 0 .1"` y gris `rgb2=".3 .3 .3"`
+
+* **13-ground-color.xml**
+
+```xml
+<mujoco model="Ejemplo 13">
+  
+  <!-- Recursos -->
+  <asset>
+
+    <!-- Establecer textura de "ajedrez",
+         con dos colores: "azul apagado" y "gris" -->
+    <texture name="grid" type="2d"
+      builtin="checker" width="512" height="512"
+      rgb1="0 0 .1" rgb2=".3 .3 .3" />
+
+    <!-- Definir un material etiquetado como "satinado" -->
+    <!-- que incluye un "grid" -->
+    <material name="azulejos" reflectance=".2" texture="grid"/>
+  </asset>
+
+
+  <worldbody>
+
+    <!-- Suelo del mundo -->
+    <!-- Suelo a cuadrados con reflejos -->
+    <geom type="plane" size="0 0 1" material="azulejos"/> 
+
+    <!-- Colocar una luz encima de la bola, a una distancia 
+         fija de su centro de masas. Es decir, que 
+         "sigue" a la bola: ES UN FOCO! -->
+    <light pos="0 0 2.6" mode="trackcom"/>
+
+    <!-- Bola libre: De color rojo  -->
+    <body pos="0 0 2">
+      <geom type="sphere" size="0.2"
+            rgba="1 0 0 1" />
+      <joint type="free"/>
+    </body>
+    
+  </worldbody>
+</mujoco>
+```
+
+Este es el resultado:
+
+![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-16_img02-Ej13-ground-color.png)  
+
+
 
 
 🚧 TODO 🚧
-* Dar color a la bola (roja?) con rgb. O tal vez el mismo color que el humanoide...
-* Poner material a la bola... (mismo que el del humanoide?)
-* Dar color a los zulejos con rgb1 y rgb2
 
