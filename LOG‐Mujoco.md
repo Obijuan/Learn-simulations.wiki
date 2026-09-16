@@ -471,11 +471,57 @@ Esta sombra se va haciendo más pequeña y más intensa a medida que la bola se 
 
 ![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-15_img30-Ej11-luz-final.png)  
 
-# Miércoles, 16-Sep-2026
+# 2026-10-16
+
+## Modelando
 
 ### Ejemplo 12: Cambiando el color de la bola
 
+Se puede cambiar el color de las geometrías utilizando el **atributo** `rgba`, en el que se especifican las 3 componentes roja, verde y azul, con valores entre 0 y 1. La última componente es la transparencia, también en el intervalo [0,1], con 0 siendo totalmente transparente y 1 totalmente opaco
+
+* **12-ball-color.xml**
+
+```xml
+<mujoco model="Ejemplo 12">
+  
+  <!-- Recursos -->
+  <asset>
+
+    <!-- Establecer textura de "ajedrez"-->
+    <texture name="grid" type="2d"
+      builtin="checker" width="512" height="512"/>
+    <!-- Definir un material etiquetado como "satinado" -->
+    <!-- que incluye un "grid" -->
+    <material name="azulejos" reflectance=".2" texture="grid"/>
+  </asset>
+
+
+  <worldbody>
+
+    <!-- Suelo del mundo -->
+    <!-- Suelo a cuadrados con reflejos -->
+    <geom type="plane" size="0 0 1" material="azulejos"/> 
+
+    <!-- Colocar una luz encima de la bola, a una distancia 
+         fija de su centro de masas. Es decir, que 
+         "sigue" a la bola: ES UN FOCO! -->
+    <light pos="0 0 2.6" mode="trackcom"/>
+
+    <!-- Bola libre: De color rojo  -->
+    <body pos="0 0 2">
+      <geom type="sphere" size="0.2" rgba="1 0 0 1"/>
+      <joint type="free"/>
+    </body>
+    
+  </worldbody>
+</mujoco>
+```
+
+La bola la ponemos de **color rojo** con `rgba="1 0 0 1". Ahora se ve mucho mejor en la simulación
+
 ![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-16_img01-Ej12-red-ball.png)  
+
+
 
 🚧 TODO 🚧
 * Dar color a la bola (roja?) con rgb. O tal vez el mismo color que el humanoide...
