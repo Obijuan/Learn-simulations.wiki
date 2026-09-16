@@ -621,6 +621,8 @@ Para establecer el color del cielo utilizamos la etiqueta `texture` e indicando 
 </mujoco>
 ```
 
+Este es el resultado:
+
 ![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-16_img03-Ej14-sky.png)  
 
 
