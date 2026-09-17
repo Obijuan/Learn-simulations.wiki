@@ -689,6 +689,8 @@ Ahora, cualquier error de sintáxis se señala en rojo en el vscode
 
 ![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-17_img01-Ej15-esquema.png)  
 
+### Ejemplo 16: Bola en rampa
+
 🚧 TODO 🚧
 
 
