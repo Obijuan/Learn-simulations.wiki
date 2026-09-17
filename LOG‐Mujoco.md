@@ -698,7 +698,6 @@ La rampa se crea con una geometría de tipo `box` a la que le aplicamos una rata
 * **16-bola-rampa.xml**
 
 ```xml
-<!-- Incluir esquema para validar ficheros xml -->
 <mujoco model="Ejemplo 16"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
         xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/google-deepmind/mujoco/3.13.0/src/xml/generated/mjcf.xsd"
@@ -729,6 +728,8 @@ La rampa se crea con una geometría de tipo `box` a la que le aplicamos una rata
     <!-- Suelo a cuadrados con reflejos -->
     <geom type="plane" size="0 0 1" material="azulejos"/> 
 
+    <!-- Rampa unida al mundo -->
+    <!-- Inclinada 30 grados. Color verde -->
     <geom type="box" size="1.5 .5 .01"
           euler="0 30 0"
           pos="1 0 0.75"
@@ -748,6 +749,7 @@ La rampa se crea con una geometría de tipo `box` a la que le aplicamos una rata
     
   </worldbody>
 </mujoco>
+
 ```
 
 La posición de la rampa la colocamos "a ojo", con el atributo `pos`. Esta es la simulación en el instante inicial
