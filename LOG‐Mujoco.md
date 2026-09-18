@@ -830,6 +830,81 @@ Luego empieza a rotar (ha desplazarse ligeramente hacia la derecha) hasta que qu
 
 ![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-18_img03-Ej17-box-fall-end.png)  
 
+### Ejemplo 18: Balanceando una plancha (Péndulo)
+
+El mismo tipo de "plancha" que hemos dejado caer libremente, la vamos a hacer oscilar como un péndulo. Para ello tenemos que restringir su movimiento añadiendo una **articulación** pasiva de tipo visagra (hinge) a lo largo del eje Y. Esto elimina todos los grados de libertad (6) menos uno: la rotación en el eje y. Pasamos de 6 a 1
+
+Como no tiene grados de libertad en x,y,z, no se puede desplazar. Y por tanto NO cae
+
+Nuestro péndulo-plancha en un cuerpo (body), asociado a una geometría de tipo "box" con las dimensiones de la plancha. Su origen está en el (0,0,0). Al crear la plancha, tiene 0.5 de altura hacia arriba (por encima del origen) y 0.5 hacia abajo, es decir, una altura total de 1 metro. PERO al crearla con `size` sólo se especifica su "media altura"
+
+Esta geometría se desplaza -0.5, por lo que el origen queda en su parte superior. Ya tenemos un cuerpo con el origen en 0,0,0 y la plancha que cae hacia abajo (está en su parte superior)
+
+Luego este cuerpo lo desplazamos 2 metros hacia arriba, por lo que el péndulo plancha queda elevado del suelo del mundo
+
+* **18-pendulo-joint.xml**
+
+```xml
+<mujoco model="Ejemplo 16"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/google-deepmind/mujoco/3.13.0/src/xml/generated/mjcf.xsd"
+        >
+
+  <!-- Recursos -->
+  <asset>
+
+    <!-- Establecer textura de "ajedrez",
+         con dos colores: "azul apagado" y "gris" -->
+    <texture name="grid" type="2d"
+      builtin="checker" width="512" height="512"
+      rgb1="0 0 .1" rgb2=".3 .3 .3" />
+
+    <!-- Definir un material etiquetado como "satinado" -->
+    <!-- que incluye un "grid" -->
+    <material name="azulejos" reflectance=".2" texture="grid"/>
+  </asset>
+
+  <worldbody>
+
+    <!-- Suelo del mundo -->
+    <geom type="plane" size="0 0 1" material="azulejos"/> 
+
+    <!-- Péndulo situado a 2 metros -->
+    <body pos="0 0 2">
+      <joint type="hinge" axis="0 1 0"/>
+
+      <!-- Geometria: una placha con el origen
+           en su parte superior-->
+      <geom type="box" size=".05 .5 0.5"
+          pos="0 0 -0.5"
+          rgba="0 0.6 0 1"/>
+    </body>
+    
+    
+  </worldbody>
+</mujoco>
+```
+
+Esto es lo que aparece al arrancar la simulación:
+
+![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-18_img04-Ej18-plancha-ini.png)  
+
+La plancha está colgando, en posición vertical, pero sin caerse. La articulación no se ve, pero está "sujeta al mundo". Y esta articulación hace que la plancha NO caiga. Observa que la simulación está corriente (no está pausada)
+
+En el panel de la derecha nos vamos a **Inspector** y desplegamos el menú de **Joints**. Ahí vemos la articulación **joint 0**, que tiene el valor **0.00** (está en radianes). En su parte izquierda hay una **barra deslizante** que usamos para dar un valor a la articulación
+
+![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-18_img05-Ej18-plancha-inspector.png)  
+
+Vamos a darle un valor inicial y realizar la simulación. La pausamos y la inicializamos (reset). Ahora desplazamos la barra deslizante hasta tener un valor no muy grande, como por ejemplo pi/4 (0.78). No consigo meter el número numéricamente, sólo con la barra deslizante (que es muy sensible)
+
+![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-18_img06-Ej18-plancha-joint-manual.png)  
+
+Al mover la barra deslizante se cambia el ángulo y vemos cómo se mueve la plancha en la simulación. Ahora le damos al **RUN** y la plancha comienza a oscilar...
+
+
+
+
+
 🚧 TODO 🚧
 
 
