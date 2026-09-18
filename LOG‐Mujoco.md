@@ -963,6 +963,9 @@ Ahora en la pestaña de **explorer** vemos el árbol completo, con los **nuevos 
 
 También en la ventana **Inspector** vemos que la articulación recibe el nombre de **visagra**  
 
+![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-18_img09-Ej19-plancha-names2.png)  
+
+
 
 🚧 TODO 🚧
 * Articulación activa mediante un servo!
