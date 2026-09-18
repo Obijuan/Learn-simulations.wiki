@@ -901,7 +901,7 @@ Vamos a darle un valor inicial y realizar la simulación. La pausamos y la inici
 
 Al mover la barra deslizante se cambia el ángulo y vemos cómo se mueve la plancha en la simulación. Ahora le damos al **RUN** y la plancha comienza a oscilar...
 
-![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-18_img06-Ej18-plancha-joint-manual.png)  
+![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-18_img07-Ej19-plancha-oscilando.png)  
 
 Como no hemos metido **amortiguamiento** la oscilación se produce hasta el infinito... tal cual ocurriría en un mundo perfecto sin rozamiento
 
