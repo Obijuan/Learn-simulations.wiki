@@ -768,6 +768,67 @@ Hasta que llega al ruelo y continúa desplazándose...
 
 ![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-17_img05-Ej16-bola-rampa-fin.png)  
 
+# 2026-09-18
+
+## Modelando
+
+### Ejemplo 17: Una plancha en caida libre
+
+En este ejemplo creamos una "caja" con forma de plancha, de color verde, inclinada respecto al eje Y, situada a 2 metros de altura, para que caiga en caida libre
+
+* **17-box-fall.xml**
+
+```xml
+<!-- Incluir esquema para validar ficheros xml -->
+<mujoco model="Ejemplo 16"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/google-deepmind/mujoco/3.13.0/src/xml/generated/mjcf.xsd"
+        >
+
+  <!-- Recursos -->
+  <asset>
+
+    <!-- Establecer textura de "ajedrez",
+         con dos colores: "azul apagado" y "gris" -->
+    <texture name="grid" type="2d"
+      builtin="checker" width="512" height="512"
+      rgb1="0 0 .1" rgb2=".3 .3 .3" />
+
+    <!-- Definir un material etiquetado como "satinado" -->
+    <!-- que incluye un "grid" -->
+    <material name="azulejos" reflectance=".2" texture="grid"/>
+  </asset>
+
+  <worldbody>
+
+    <!-- Suelo del mundo -->
+    <!-- Suelo a cuadrados con reflejos -->
+    <geom type="plane" size="0 0 1" material="azulejos"/> 
+
+    <!-- Plancha inclinada situada 2m de altura, en caida libre -->
+    <body>
+      <geom type="box" size=".5 .5 .01"
+          euler="0 -30 0"
+          pos="0 0 2"
+          rgba="0 0.6 0 1"/>
+      <joint type="free"/>
+    </body>
+    
+  </worldbody>
+</mujoco>
+```
+
+Esta es la posición inicial:
+
+![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-18_img01-Ej17-box-fall-ini.png)  
+
+La placha empieza a caer, sin rotar, porque no hay ninguna fuerza que genere momento, hasta que contacta con el suelo
+
+![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-18_img02-Ej17-box-fall-contact.png)  
+
+Luego empieza a rotar (ha desplazarse ligeramente hacia la derecha) hasta que queda estable en el suelo
+
+![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-18_img03-Ej17-box-fall-end.png)  
 
 🚧 TODO 🚧
 
