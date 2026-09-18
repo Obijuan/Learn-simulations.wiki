@@ -905,9 +905,66 @@ Al mover la barra deslizante se cambia el ángulo y vemos cómo se mueve la plan
 
 Como no hemos metido **amortiguamiento** la oscilación se produce hasta el infinito... tal cual ocurriría en un mundo perfecto sin rozamiento
 
+### Ejemplo 19: Poniendo nombres
+
+Según se va aumentando la complejidad del sistema físico a simular, es conveniente poner **nombres** a las partes, para localizarlas más fácilmente en los controls gráficos. Este ejemplo es el mismo del **péndulo plancha**, pero poniendo nombres
+
+La articulación la nombramos como **visagra**, el cuerpo como **plancha**, el suelo como **suelo**...
+
+Utilizamos el atributo `name`
+
+* **19-pendulo-joint-names.xml**
+
+```xml
+<!-- Incluir esquema para validar ficheros xml -->
+<mujoco model="Ejemplo 19"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/google-deepmind/mujoco/3.13.0/src/xml/generated/mjcf.xsd"
+        >
+
+  <!-- Recursos -->
+  <asset>
+
+    <!-- Establecer textura de "ajedrez",
+         con dos colores: "azul apagado" y "gris" -->
+    <texture name="grid" type="2d"
+      builtin="checker" width="512" height="512"
+      rgb1="0 0 .1" rgb2=".3 .3 .3" />
+
+    <!-- Definir un material etiquetado como "satinado" -->
+    <!-- que incluye un "grid" -->
+    <material name="azulejos" reflectance=".2" texture="grid"/>
+  </asset>
+
+  <worldbody>
+
+    <!-- Suelo del mundo -->
+    <geom name="suelo" type="plane" size="0 0 1" material="azulejos"/> 
+
+    <!-- Péndulo situado a 2 metros -->
+    <body name="plancha" pos="0 0 2">
+      <joint name="visagra" type="hinge" axis="0 1 0"/>
+
+      <!-- Geometria: una placha con el origen
+           en su parte superior-->
+      <geom name="plancha_box" type="box" size=".05 .5 0.5"
+          pos="0 0 -0.5"
+          rgba="0 0.6 0 1"/>
+    </body>
+    
+    
+  </worldbody>
+</mujoco>
+```
+
+Ahora en la pestaña de **explorer** vemos el árbol completo, con los **nuevos nombres**:
+
+![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-18_img08-Ej19-plancha-names.png)
+
+También en la ventana **Inspector** vemos que la articulación recibe el nombre de **visagra**  
 
 
 🚧 TODO 🚧
-
+* Articulación activa mediante un servo!
 
 
