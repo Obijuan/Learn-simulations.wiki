@@ -1009,7 +1009,7 @@ Ponemos las fuentes al 100% para reducirlas (por defecto están al 150%), por lo
 
 Si pulsamos la tecla `p` aparece la señal de control que se aplica a los servos: una onda sinusoidal. ¡Brutal!
 
-
+![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-21_img03-repyz-sin.png)  
 
 
 🚧 TODO 🚧
