@@ -973,7 +973,31 @@ Roberto Calvo ha creado una demo espectacular del modelado de un módulo REPYZ e
 
 https://github.com/rocapal/repyz-mujoco
 
-Lo voy a poner en marcha....
+Lo voy a poner en marcha.... Ejecuto el fichero `install_venv.sh`
+
+```bash
+obijuan@JANEL:~/Develop/repyz-mujoco$ ./install_venv.sh 
+Creating Python virtual environment in the 'venv' folder...
+Activating the virtual environment temporarily...
+Updating pip to the latest version...
+Requirement already satisfied: pip in ./venv/lib/python3.12/site-packages (24.0)
+Collecting pip
+  Downloading pip-26.2.1-py3-none-any.whl.metadata (4.6 kB)
+[...]
+```
+
+Se crea un entorno virtual de python, con mujoco instalado. Me meto en él:
+
+```bash
+obijuan@JANEL:~/Develop/repyz-mujoco$ . venv/bin/activate
+(venv) obijuan@JANEL:~/Develop/repyz-mujoco$
+```
+
+
+
+
+
+
 
 🚧 TODO 🚧
 * Articulación activa mediante un servo!
