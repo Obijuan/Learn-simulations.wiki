@@ -993,7 +993,13 @@ obijuan@JANEL:~/Develop/repyz-mujoco$ . venv/bin/activate
 (venv) obijuan@JANEL:~/Develop/repyz-mujoco$
 ```
 
+La simulación se lanza con:
 
+```bash
+(venv) obijuan@JANEL:~/Develop/repyz-mujoco$ python3 visualize.py
+```
+
+Esto es lo que aparece inicialmente:
 
 
 
