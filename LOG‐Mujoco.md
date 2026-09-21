@@ -965,7 +965,15 @@ También en la ventana **Inspector** vemos que la articulación recibe el nombre
 
 ![](https://github.com/Obijuan/Learn-simulations/blob/main/wiki/LOG-Mujoco/images/2026-09-18_img09-Ej19-plancha-names2.png)  
 
+# Lunes, 21-Sep-2026
 
+## REPYZ-MUJOCO
+
+Roberto Calvo ha creado una demo espectacular del modelado de un módulo REPYZ en Mujoco. Aquí está el repo:
+
+https://github.com/rocapal/repyz-mujoco
+
+Lo voy a poner en marcha....
 
 🚧 TODO 🚧
 * Articulación activa mediante un servo!
